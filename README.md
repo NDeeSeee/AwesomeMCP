@@ -91,6 +91,7 @@ Maintained in [modelcontextprotocol/servers](https://github.com/modelcontextprot
 
 - [Slack](https://github.com/modelcontextprotocol/servers/tree/main/src/slack) — Post messages and read channels.
 - [Notion](https://github.com/makenotion/notion-mcp-server) — Official Notion server for pages and databases.
+- [Peeve](https://docs.peeve.ai/mcp/overview) — Official hosted remote MCP server for Peeve, an AI customer support agent, letting assistants answer and resolve hand-offs, look up customers and manage the team.
 - [Linear](https://github.com/linear/linear-mcp-server) — Manage Linear issues and projects.
 - [Google Drive](https://github.com/modelcontextprotocol/servers/tree/main/src/gdrive) — Search and read Drive files.
 
