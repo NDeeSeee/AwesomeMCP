@@ -93,6 +93,7 @@ Maintained in [modelcontextprotocol/servers](https://github.com/modelcontextprot
 - [Notion](https://github.com/makenotion/notion-mcp-server) — Official Notion server for pages and databases.
 - [Linear](https://github.com/linear/linear-mcp-server) — Manage Linear issues and projects.
 - [Google Drive](https://github.com/modelcontextprotocol/servers/tree/main/src/gdrive) — Search and read Drive files.
+- [LinkedCamp](https://docs.linkedcamp.com/mcp/overview) — Official hosted remote MCP server for LinkedCamp, LinkedIn and email outreach software for B2B lead generation agencies, letting assistants build campaigns and sequences, handle the unified inbox, manage leads and pull reports.
 
 ### Search & Web
 
