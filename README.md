@@ -100,6 +100,7 @@ Maintained in [modelcontextprotocol/servers](https://github.com/modelcontextprot
 - [Exa](https://github.com/exa-labs/exa-mcp-server) — AI-native web search.
 - [Tavily](https://github.com/tavily-ai/tavily-mcp) — Search and content extraction for agents.
 - [Perplexity](https://github.com/ppl-ai/modelcontextprotocol) — Query the Perplexity Sonar API.
+- [Leadsets](https://github.com/leadsets/leadsets-mcp) — Hosted remote MCP server for B2B people and company search, contact enrichment, email verification, and website scraping.
 
 ### Finance
 
